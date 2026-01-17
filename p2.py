@@ -1,0 +1,10 @@
+import numpy as np
+a=np.array([[3,4,5,1,2],[4,5,6,2,3],[5,6,7,3,4],[6,7,8,4,5]])
+print(a)
+print(a.ndim)
+b=a.reshape([1,2,10])
+print(b)
+print(b.ndim)
+c=b.reshape([20])
+print(c)
+print(c.ndim )

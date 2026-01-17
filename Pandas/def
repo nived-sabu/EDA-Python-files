@@ -1,0 +1,9 @@
+pandas data structure
+#.....................................
+3
+type of data structures
+1
+
+1. Series     : 1 Dimension  eg:list,tuple,set,dictionary
+2.  Data Frame  : 2 Diamension   eg: nested list,nested dictionary , text,csv,json
+3. Label   :3 Diamension
